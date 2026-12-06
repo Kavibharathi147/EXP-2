@@ -48,25 +48,39 @@ Procedure for Load test:
 7.   The motor is switched off by using DPST switch 1 after bringing all the rheostats to initial position.
 
 Tabulation for Open Circuit Test
-<img width="388" height="352" alt="Screenshot 2026-10-25 151722" src="https://github.com/user-attachments/assets/2731359a-2cfe-418a-842a-723e31c0f34f" />
+<img width="1562" height="1365" alt="beee 2 4" src="https://github.com/user-attachments/assets/44618572-8db6-40b1-a673-d60801311262" />
+
 
 Tabulation for Load Test:
-<img width="336" height="368" alt="Screenshot 2026-10-25 151737" src="https://github.com/user-attachments/assets/f11516a1-1928-488d-aa38-d496421b1f60" />
+<img width="1239" height="1293" alt="beee 2 6" src="https://github.com/user-attachments/assets/8b5c3c59-9629-41b2-9c77-f957406cdf35" />
 
-Model graph:<img width="377" height="240" alt="Screenshot 2026-10-25 151811" src="https://github.com/user-attachments/assets/0205b497-536f-4a6a-a9b2-f393e3ef3517" />
-<img width="357" height="251" alt="Screenshot 2026-10-25 151827" src="https://github.com/user-attachments/assets/1b18d17d-3d2d-48b2-8ddb-2754ddf7c8ae" />
 
-Calculation: 
+Model graph:
+OPEN CIRCUIT:
+<img width="1532" height="834" alt="beee 2 3" src="https://github.com/user-attachments/assets/e2d58f94-b334-49bb-936f-aadcbe630b9f" />
+LOAD CIRCUIT:
+<img width="1150" height="855" alt="beee 2 5" src="https://github.com/user-attachments/assets/6043cc82-0959-4cc6-b25e-2d78fd2d8eb1" />
+
+
+
+DIAGRAM:
 
 Open circuit characteristics
-<img width="660" height="345" alt="Screenshot 2026-10-25 151851" src="https://github.com/user-attachments/assets/6f8d1598-2961-4e1a-8d17-6e16613ee6d6" />
+<img width="1642" height="1502" alt="beee 2 1" src="https://github.com/user-attachments/assets/4156120e-08b1-480d-8db2-122dfb796c4c" />
 
-  
+
 Load Characteristics:
-<img width="452" height="812" alt="Screenshot 2026-10-25 151928" src="https://github.com/user-attachments/assets/1929ae20-d466-406f-8e76-ac477a72d037" />
+
+<img width="1708" height="1469" alt="beee 2 2" src="https://github.com/user-attachments/assets/c3234bc4-2c95-477e-b42f-02358add4986" />
+
 
 Result:
-<img width="1288" height="758" alt="Screenshot 2026-10-23 105805" src="https://github.com/user-attachments/assets/28473f7a-4f48-4f48-aabb-9b38e3f5de2d" />
-<img width="1688" height="812" alt="Screenshot 2026-10-23 211132" src="https://github.com/user-attachments/assets/4cb4fb0d-c284-459e-8511-6b324150a4d0" />
+OPEN CIRCUIT:
+<img width="1288" height="758" alt="image" src="https://github.com/user-attachments/assets/b36943b7-c64f-4ffc-890b-2c0af8ca101d" />
+<img width="887" height="359" alt="image" src="https://github.com/user-attachments/assets/a8555e63-828b-473f-bd0d-328cacbba32e" />
+LOAD CIRCUIT:
+<img width="1600" height="769" alt="image" src="https://github.com/user-attachments/assets/0c989f75-7bdd-426a-9b35-bac2826e14b0" />
+<img width="1600" height="477" alt="image" src="https://github.com/user-attachments/assets/23ad4490-dce5-4871-af09-34bb698bf107" />
+
 
 The load test on separately excited generators and to obtain the characteristics was verified.
